@@ -1,0 +1,100 @@
+
+{
+    "artisans": [
+        {
+            "id": "artisan-1",
+            "name": "Priya Sharma",
+            "craft": "Pottery",
+            "location": "Jaipur, Rajasthan",
+            "story": "From the vibrant heart of Jaipur, Priya Sharma channels generations of pottery tradition into every piece she creates. Her work is a dialogue between the rich heritage of Rajasthani blue pottery and a contemporary aesthetic, resulting in functional art that brings a touch of timeless elegance to modern homes. Each spin of the wheel is a story, each glaze a memory of her land.",
+            "profileImage": "artisan-profile-1",
+            "craftName": "Jaipur Blue Pottery",
+            "craftHeritage": "Originating from Turko-Persian techniques, Jaipur Blue Pottery is renowned for its distinctive blue dye and for being made without clay. It uses a mix of quartz stone powder, powdered glass, and other materials.",
+            "craftProcess": "The process is intricate, involving the careful preparation of the dough, molding, engraving, and a unique firing process at very low temperatures. This results in its characteristic fragility and beauty."
+        },
+        {
+            "id": "artisan-2",
+            "name": "Rohan Das",
+            "craft": "Weaving",
+            "location": "Kolkata, West Bengal",
+            "story": "In a small village on the outskirts of Kolkata, Rohan Das sits at his loom, weaving dreams into reality. A master of the Jamdani technique, his textiles are ethereal, featuring intricate motifs that seem to float on the sheer fabric. Rohan's passion is to keep this ancient art alive, passing down the skill and stories to the next generation of weavers in his community.",
+            "profileImage": "artisan-profile-2",
+            "craftName": "Jamdani Weaving",
+            "craftHeritage": "A fine muslin textile produced for centuries in Bengal, Jamdani is one of the most time and labor-intensive forms of handloom weaving. It is recognized as a UNESCO Intangible Cultural Heritage of Humanity.",
+            "craftProcess": "The weaving process is similar to tapestry work, where small shuttles of thread are passed through the warp. The result is a complex pattern that is perfectly integrated with the fabric, not embroidered on top."
+        }
+    ],
+    "products": [
+        {
+            "id": "product-1",
+            "artisanId": "artisan-1",
+            "name": "Azure Blossom Vase",
+            "description": "A stunning hand-painted blue pottery vase, perfect for adding a touch of Rajasthani elegance to your home decor. Its intricate floral motifs are a testament to masterful craftsmanship.",
+            "price": 45.00,
+            "images": ["product-image-1"],
+            "category": "Pottery",
+            "materials": "Quartz powder, Glass",
+            "techniques": "Hand-painted, Low-fire",
+            "inspiration": "The gardens of Amer Fort",
+            "keyFeatures": "Lead-free, eco-friendly"
+        },
+        {
+            "id": "product-2",
+            "artisanId": "artisan-1",
+            "name": "Celestial Mug Set",
+            "description": "Enjoy your morning coffee with this beautiful set of two hand-crafted ceramic mugs. The deep blue glaze is reminiscent of a starry night sky.",
+            "price": 35.00,
+            "images": ["product-image-2"],
+            "category": "Pottery",
+            "materials": "Stoneware clay, non-toxic glaze",
+            "techniques": "Wheel-thrown, Hand-glazed",
+            "inspiration": "The night sky over the Thar desert",
+            "keyFeatures": "Microwave and dishwasher safe"
+        },
+        {
+            "id": "product-3",
+            "artisanId": "artisan-2",
+            "name": "Whispering Wind Scarf",
+            "description": "An ethereal Jamdani weave scarf, light as air and incredibly soft. The delicate, hand-woven paisley motifs in white on a serene grey base make this a piece of wearable art.",
+            "price": 75.00,
+            "images": ["product-image-3"],
+            "category": "Weaving",
+            "materials": "Fine cotton, Zari thread",
+            "techniques": "Jamdani handloom weaving",
+            "inspiration": "The gentle breeze of the Bengal monsoon",
+            "keyFeatures": "Extremely lightweight, intricate patterns"
+        }
+    ],
+    "images": [
+        {
+            "id": "artisan-profile-1",
+            "description": "Profile of Priya Sharma",
+            "imageUrl": "https://picsum.photos/seed/artisan-woman-pottery/400/400",
+            "imageHint": "artisan portrait"
+        },
+        {
+            "id": "artisan-profile-2",
+            "description": "Profile of Rohan Das",
+            "imageUrl": "https://picsum.photos/seed/artisan-man-weaving/400/400",
+            "imageHint": "artisan portrait"
+        },
+        {
+            "id": "product-image-1",
+            "description": "Azure Blossom Vase",
+            "imageUrl": "https://picsum.photos/seed/blue-pottery-vase/600/400",
+            "imageHint": "blue pottery"
+        },
+        {
+            "id": "product-image-2",
+            "description": "Celestial Mug Set",
+            "imageUrl": "https://picsum.photos/seed/ceramic-mugs/600/400",
+            "imageHint": "ceramic mugs"
+        },
+        {
+            "id": "product-image-3",
+            "description": "Whispering Wind Scarf",
+            "imageUrl": "https://picsum.photos/seed/woven-scarf/600/400",
+            "imageHint": "woven scarf"
+        }
+    ]
+}
